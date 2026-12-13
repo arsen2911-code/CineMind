@@ -1,0 +1,8 @@
+<resources>
+<style name="ScreenTitle" parent="TextAppearance.Material3.HeadlineMedium"><item name="android:textSize">28sp</item><item name="android:textStyle">bold</item><item name="android:textColor">@color/ink</item></style>
+<style name="ShelfTitle" parent="TextAppearance.Material3.TitleLarge"><item name="android:fontFamily">serif</item><item name="android:textSize">22sp</item><item name="android:textColor">@color/ink</item></style>
+<style name="FilmTitle" parent="TextAppearance.Material3.TitleMedium"><item name="android:textSize">15sp</item><item name="android:textColor">@color/ink</item></style>
+<style name="Minor" parent="TextAppearance.Material3.BodySmall"><item name="android:textSize">13sp</item><item name="android:textColor">@color/muted</item></style>
+<style name="Indicator"><item name="android:color">@color/lift</item><item name="android:width">54dp</item><item name="android:height">32dp</item><item name="shapeAppearance">@style/Pill</item></style>
+<style name="Pill"><item name="cornerSize">50%</item></style>
+</resources>

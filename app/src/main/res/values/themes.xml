@@ -1,0 +1,21 @@
+<resources>
+<style name="CineMind" parent="Theme.Material3.DayNight.NoActionBar">
+<item name="colorPrimary">@color/gold</item><item name="colorOnPrimary">@color/bg</item>
+<item name="android:windowBackground">@color/bg</item><item name="colorSurface">@color/panel</item>
+<item name="colorOnSurface">@color/ink</item><item name="android:colorBackground">@color/bg</item>
+<item name="android:textColorPrimary">@color/ink</item><item name="android:fontFamily">sans</item>
+<item name="colorSecondary">@color/gold</item>
+<item name="colorTertiary">@color/gold</item>
+<item name="colorPrimaryContainer">@color/lift</item>
+<item name="colorOnPrimaryContainer">@color/gold</item>
+<item name="colorSecondaryContainer">@color/lift</item>
+<item name="colorOnSecondaryContainer">@color/gold</item>
+<item name="colorSurfaceVariant">@color/lift</item>
+<item name="colorOnSurfaceVariant">@color/muted</item>
+<item name="colorOutline">@color/line</item>
+<item name="colorControlActivated">@color/gold</item>
+<item name="colorAccent">@color/gold</item>
+<item name="colorSurfaceContainer">@color/panel</item>
+<item name="colorSurfaceContainerHigh">@color/lift</item>
+<item name="colorSurfaceContainerLow">@color/panel</item>
+</style></resources>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="com.cinemind.app.EngineTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-12T08:05:47.946Z" hostname="build-host" time="0.019">
+  <properties />
+  <testcase name="positiveSignal" classname="com.cinemind.app.EngineTest" time="0.006" />
+  <testcase name="halfStars" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="excludesSeen" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="coldStartAndDuplicates" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="semanticOrdering" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="identity" classname="com.cinemind.app.EngineTest" time="0.001" />
+  <testcase name="invalidVectors" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="invalidScale" classname="com.cinemind.app.EngineTest" time="0.004" />
+  <testcase name="profileDirection" classname="com.cinemind.app.EngineTest" time="0.002" />
+  <testcase name="catalogue" classname="com.cinemind.app.EngineTest" time="0.003" />
+  <testcase name="unitCosine" classname="com.cinemind.app.EngineTest" time="0.0" />
+  <testcase name="negativeSignal" classname="com.cinemind.app.EngineTest" time="0.0" />
+  </testsuite>

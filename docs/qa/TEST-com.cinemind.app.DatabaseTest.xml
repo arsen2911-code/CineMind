@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="com.cinemind.app.DatabaseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-12T08:05:34.493Z" hostname="build-host" time="13.443">
+  <properties />
+  <testcase name="activity" classname="com.cinemind.app.DatabaseTest" time="12.192" />
+  <testcase name="rollback" classname="com.cinemind.app.DatabaseTest" time="0.079" />
+  <testcase name="historySurvivesEdits" classname="com.cinemind.app.DatabaseTest" time="0.12" />
+  <testcase name="seedIsIdempotent" classname="com.cinemind.app.DatabaseTest" time="0.65" />
+  </testsuite>

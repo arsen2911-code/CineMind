@@ -1,0 +1,38 @@
+**/build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.jks
+*.keystore
+*.litertlm
+.env*
+*.apk
+*.aab
+.DS_Store
+*.iml
+secrets.properties
+
+# Local configuration
+local.properties
+.env
+.env.*
+secrets.properties
+
+# Build and IDE files
+.gradle/
+.kotlin/
+.idea/
+**/build/
+.DS_Store
+
+# Signing keys
+*.jks
+*.keystore
+
+# AI models and binaries
+*.litertlm
+*.tflite
+*.gguf
+*.apk
+*.aab
